@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RescuEats | Save Food. Save Money.</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fffaf3;
+      color: #2f2f2f;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #2e7d32;
+      color: white;
+      padding: 20px 10%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      font-size: 28px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+    }
+
+    .hero {
+      padding: 80px 10%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      align-items: center;
+      gap: 40px;
+      background: linear-gradient(135deg, #fff3d6, #e8f5e9);
+    }
+
+    .hero h2 {
+      font-size: 46px;
+      color: #1b5e20;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+
+    .hero-card {
+      background: white;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+      text-align: center;
+    }
+
+    .hero-card img {
+      width: 100%;
+      max-width: 360px;
+      border-radius: 16px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #f9a825;
+      color: #222;
+      padding: 14px 24px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 6px;
+    }
+
+    .btn.secondary {
+      background: #2e7d32;
+      color: white;
+    }
+
+    section {
+      padding: 60px 10%;
+    }
+
+    section h2 {
+      text-align: center;
+      color: #1b5e20;
+      font-size: 34px;
+      margin-bottom: 35px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 18px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .card h3 {
+      color: #2e7d32;
+      margin-bottom: 10px;
+    }
+
+    .how-it-works {
+      background: #e8f5e9;
+    }
+
+    .cta {
+      background: #1b5e20;
+      color: white;
+      text-align: center;
+    }
+
+    .cta h2 {
+      color: white;
+    }
+
+    .contact {
+      text-align: center;
+      background: #fff3d6;
+    }
+
+    footer {
+      background: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 18px;
+    }
+
+    @media (max-width: 700px) {
+      .hero h2 {
+        font-size: 36px;
+      }
+
+      nav {
+        margin-top: 12px;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 5px 10px 0 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>RescuEats</h1>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#benefits">Benefits</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h2>Save Food. Save Money. Support Local Vendors.</h2>
+      <p>RescuEats connects local food vendors with nearby customers who want affordable meals before unsold food goes to waste.</p>
+      <a href="#contact" class="btn">Join as a Vendor</a>
+      <a href="#features" class="btn secondary">Find Discounted Meals</a>
+    </div>
+    <div class="hero-card">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80" alt="Affordable food meals" />
+      <h3>Real-time discounted food alerts near you</h3>
+      <p>Turn unsold meals into extra income and help reduce food waste in your community.</p>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2>Key Features</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Food Listings</h3>
+        <p>Vendors can post unsold meals, prices, quantity, and pickup time.</p>
+      </div>
+      <div class="card">
+        <h3>Discount Alerts</h3>
+        <p>Customers receive alerts when affordable food is available nearby.</p>
+      </div>
+      <div class="card">
+        <h3>Location Search</h3>
+        <p>Users can easily find nearby carinderias, bakeries, and food stalls.</p>
+      </div>
+      <div class="card">
+        <h3>Easy Reservation</h3>
+        <p>Customers can reserve meals and claim them before closing time.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="benefits" class="how-it-works">
+    <h2>Why Choose RescuEats?</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>For Vendors</h3>
+        <p>Earn extra income from food that would otherwise be thrown away.</p>
+      </div>
+      <div class="card">
+        <h3>For Customers</h3>
+        <p>Get affordable, ready-to-eat meals from trusted local sellers.</p>
+      </div>
+      <div class="card">
+        <h3>For Communities</h3>
+        <p>Reduce food waste while supporting small local businesses.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Ready to Rescue Food?</h2>
+    <p>Be part of a community that turns surplus food into savings and opportunity.</p>
+    <br />
+    <a href="#contact" class="btn">Contact Us Now</a>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact RescuEats</h2>
+    <p><strong>Email:</strong> rescueats@gmail.com</p>
+    <p><strong>Facebook:</strong> facebook.com/RescuEats</p>
+    <p><strong>Location:</strong> Butuan City, Philippines</p>
+    <br />
+    <a href="mailto:rescueats@gmail.com" class="btn secondary">Send Inquiry</a>
+  </section>
+
+  <footer>
+    <p>© 2026 RescuEats. Reducing food waste, one meal at a time.</p>
+  </footer>
+</body>
+</html>
